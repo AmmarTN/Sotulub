@@ -91,12 +91,6 @@ class BottomNavLayoutContent extends StatelessWidget {
         unselectedPic: MainSvgImageConstants.vouchersUnselectedIcon,
         label: t.nav_bar_items.track,
       ),
-      MainTabItem(
-        selected: currentIndex == 4,
-        selectedPic: MainSvgImageConstants.chauffeursSelectedIcon,
-        unselectedPic: MainSvgImageConstants.chauffeursUnselectedIcon,
-        label: t.nav_bar_items.profile,
-      ),
     ];
   }
 
