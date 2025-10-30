@@ -5,7 +5,7 @@ import 'package:sotulub_app/i18n/strings.g.dart';
 import 'package:sotulub_app/presentation/common/constants/assets_constants.dart';
 import 'package:sotulub_app/presentation/common/theme/app_text_styles.dart';
 import 'package:sotulub_app/presentation/common/utils/bottomSheet/BottomSheetHelper.dart';
-import 'package:sotulub_app/presentation/common/widgets/buttons/hia_main_button.dart';
+import 'package:sotulub_app/presentation/common/widgets/buttons/sb_main_button.dart';
 import 'package:sotulub_app/presentation/common/widgets/images/app_svg_image.dart';
 
 class OperationStatusSheetContent extends StatelessWidget {

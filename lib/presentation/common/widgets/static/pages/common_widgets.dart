@@ -1,10 +1,18 @@
+import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:sotulub_app/i18n/strings.g.dart';
+import 'package:sotulub_app/presentation/common/constants/assets_constants.dart';
+import 'package:sotulub_app/presentation/common/routes/router.dart';
 import 'package:sotulub_app/presentation/common/theme/app_buttons_theme.dart';
+import 'package:sotulub_app/presentation/common/theme/app_text_styles.dart';
 import 'package:sotulub_app/presentation/common/utils/bottomSheet/BottomSheetHelper.dart';
-import 'package:sotulub_app/presentation/common/widgets/buttons/hia_main_button.dart';
+import 'package:sotulub_app/presentation/common/widgets/buttons/sb_main_button.dart';
+import 'package:sotulub_app/presentation/common/widgets/buttons/sb_text_button.dart';
 import 'package:sotulub_app/presentation/common/widgets/checkbox/checkBox_widget.dart';
 import 'package:sotulub_app/presentation/common/widgets/fields/main_text_field.dart';
+import 'package:sotulub_app/presentation/common/widgets/images/app_asset_image.dart';
+import 'package:sotulub_app/presentation/common/widgets/static/pages/driver_home_screen.dart';
 import 'package:sotulub_app/presentation/common/widgets/switcher/adaptive_switcher.dart';
 
 class CommonWidgetsPage extends StatelessWidget {
@@ -51,12 +59,34 @@ class CommonWidgetsPage extends StatelessWidget {
               onPressed: () {
                 BottomSheetHelper.showWidgetBottomSheet(
                   context: context,
-                  content: Container(color: Colors.red, height: double.infinity, width: double.infinity),
+                  content: Padding(
+                    padding: EdgeInsets.symmetric(horizontal: 22.w, vertical: 22.h),
+                    child: Column(
+                      children: [
+                        Text("Test", style: AppTextStyles(context).px20wBold().toSecondaryBlueColor),
+                        SizedBox(height: 20.h),
+                        MainImageAsset(path: MainImageAssetConstants.sotulubLogo),
+                        SizedBox(height: 40.h),
+                        MainButton(onPressed: () {}, text: t.common.save),
+                      ],
+                    ),
+                  ),
                   isDismissible: true,
                   textFieldKeepFocus: false,
                 );
               },
               text: 'Common Widgets',
+            ),
+          ),
+          SizedBox(height: 10.h),
+          Padding(
+            padding: EdgeInsets.symmetric(horizontal: 16.w),
+            child: MainButton(
+              type: MainButtonType.secondaryWhite,
+              onPressed: () {
+                context.router.push(DriverHomeRoute());
+              },
+              text: 'Chauffeurs',
             ),
           ),
         ],

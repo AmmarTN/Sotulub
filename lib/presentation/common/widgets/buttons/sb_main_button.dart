@@ -72,7 +72,7 @@ class MainButton extends StatelessWidget {
                           overflow: TextOverflow.ellipsis,
                           style:
                               textStyle ??
-                              AppTextStyles(context).px14wRegular().copyWith(
+                              AppTextStyles(context).px16wMedium().copyWith(
                                 color: _getTextColorForType(type),
                                 letterSpacing: -0.084,
                                 height: 1.43,

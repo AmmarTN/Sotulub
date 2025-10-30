@@ -1,6 +1,7 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:sotulub_app/presentation/common/cubit/language/language_cubit.dart';
+import 'package:sotulub_app/presentation/common/widgets/static/pages/driver_home_screen.dart';
 import 'package:sotulub_app/presentation/features/bottom_nav_layout_manager.dart/bottom_nav_layout_widget.dart';
 import 'package:sotulub_app/presentation/features/splash_page/splash_page.dart';
 import 'package:sotulub_app/presentation/sotulub_app.dart';
@@ -23,6 +24,11 @@ class AppRouter extends RootStackRouter {
     ),
     CustomRoute(
       page: BottomNavLayoutRoute.page,
+      transitionsBuilder: TransitionsBuilders.fadeIn,
+      durationInMilliseconds: _duration,
+    ),
+    CustomRoute(
+      page: DriverHomeRoute.page,
       transitionsBuilder: TransitionsBuilders.fadeIn,
       durationInMilliseconds: _duration,
     ),

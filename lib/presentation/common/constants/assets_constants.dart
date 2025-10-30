@@ -30,6 +30,7 @@ class MainSvgImageConstants {
   //Appbar icons
   static String notificationIcon = '$_basePathSvg/notification.svg';
   static String profilePlaceholderIcon = '$_basePathSvg/profile_placeholder.svg';
+  static String sotulubHorizontalLogo = '$_basePathSvg/sotulub_horiz_logo.svg';
 
   //others
   static String addCircleHalfDotIcon = '$_basePathSvg/add_circle_halfdot.svg';
@@ -73,6 +74,7 @@ class MainSvgImageConstants {
   static String steeringWheelIcon = '$_basePathSvg/steering_wheel.svg';
   static String userFillGreenIcon = '$_basePathSvg/user_fill_green.svg';
   static String userListIcon = '$_basePathSvg/user_list.svg';
+  static String arrowIcon = '$_basePathSvg/arrow.svg';
   
 
 

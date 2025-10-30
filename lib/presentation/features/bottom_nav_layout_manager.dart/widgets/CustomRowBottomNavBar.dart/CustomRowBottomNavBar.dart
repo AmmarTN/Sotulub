@@ -56,12 +56,13 @@ class NavBarContent extends StatelessWidget {
     return Stack(
       children: [
         Container(
-          padding: EdgeInsets.symmetric(horizontal: 15 .w),
+          padding: EdgeInsets.symmetric(horizontal: 15.w),
           height: height,
           decoration: BoxDecoration(color: backgroundColor),
           child: Padding(
-            padding: EdgeInsets.only(top: 12.h, bottom: 20.h),
+            padding: EdgeInsets.only(top: 0.h, bottom: 20.h),
             child: Row(
+            
               children: tabItems.asMap().entries.map((entry) {
                 int index = entry.key;
                 final tabItem = entry.value;

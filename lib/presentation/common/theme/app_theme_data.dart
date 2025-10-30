@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:sotulub_app/presentation/common/cubit/language/language_cubit.dart';
 import 'package:sotulub_app/presentation/common/theme/app_buttons_theme.dart';
 import 'package:sotulub_app/presentation/common/utils/general_utils.dart';
-import 'package:sotulub_app/presentation/common/widgets/buttons/hia_text_button.dart';
+import 'package:sotulub_app/presentation/common/widgets/buttons/sb_text_button.dart';
 
 import 'app_colors.dart';
 import 'app_text_styles.dart';

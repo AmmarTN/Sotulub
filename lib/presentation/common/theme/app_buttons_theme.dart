@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:sotulub_app/presentation/common/theme/app_colors.dart';
 import 'package:sotulub_app/presentation/common/utils/general_utils.dart';
-import 'package:sotulub_app/presentation/common/widgets/buttons/hia_text_button.dart';
+import 'package:sotulub_app/presentation/common/widgets/buttons/sb_text_button.dart';
 
 enum MainButtonType { mainGreen, secondaryWhite }
 

@@ -23,8 +23,23 @@ class BNavBarItem extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Column(
-      mainAxisAlignment: MainAxisAlignment.center,
+      mainAxisAlignment: MainAxisAlignment.start,
       children: [
+        SizedBox(height: 8.h),
+        AnimatedOpacity(
+          duration: Duration(milliseconds: 250),
+          opacity: selected ? 1.0 : 0.0,
+          curve: Curves.ease,
+          child: AnimatedContainer(
+            duration: Duration(milliseconds: 250),
+            curve: Curves.ease,
+            width: selected ? 53.w : 0,
+            height: 2.h,
+            decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.all(Radius.circular(8.r))),
+          ),
+        ),
+
+        SizedBox(height: 8.h),
         MainSvgImage(path: selected ? selectedPic : unselectedPic, height: 24.h, width: 24.h),
         SizedBox(height: 6.h),
         selected
@@ -61,8 +76,21 @@ class BNavBarItemSelected extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Column(
-      mainAxisAlignment: MainAxisAlignment.center,
+      mainAxisAlignment: MainAxisAlignment.start,
       children: [
+        AnimatedOpacity(
+          duration: Duration(milliseconds: 250),
+          opacity: 1.0,
+          curve: Curves.ease,
+          child: AnimatedContainer(
+            duration: Duration(milliseconds: 250),
+            curve: Curves.ease,
+            width: 53.w,
+            height: 2.h,
+            decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.all(Radius.circular(8.r))),
+          ),
+        ),
+        SizedBox(height: 8.h),
         Center(
           child: MainSvgImage(path: selectedPic, height: 24.h, width: 24.h),
         ),

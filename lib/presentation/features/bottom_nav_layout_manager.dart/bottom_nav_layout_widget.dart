@@ -9,6 +9,7 @@ import 'package:sotulub_app/injection.dart';
 import 'package:sotulub_app/presentation/common/constants/assets_constants.dart';
 import 'package:sotulub_app/presentation/common/cubit/bottom_nav_bar/bottom_nav_bar_cubit.dart';
 import 'package:sotulub_app/presentation/common/widgets/static/pages/common_widgets.dart';
+import 'package:sotulub_app/presentation/common/widgets/static/pages/driver_home_screen.dart';
 import 'package:sotulub_app/presentation/features/bottom_nav_layout_manager.dart/models/tabItem.dart';
 import 'package:sotulub_app/presentation/features/splash_page/splash_page.dart';
 import 'widgets/BottomNavLayoutResources/layout.dart';
@@ -71,25 +72,25 @@ class BottomNavLayoutContent extends StatelessWidget {
         selected: currentIndex == 0,
         selectedPic: MainSvgImageConstants.homeSelectedIcon,
         unselectedPic: MainSvgImageConstants.homeUnselectedIcon,
-        label: t.nav_bar_items.home,
+        label: "Acceuil",
       ),
       MainTabItem(
         selected: currentIndex == 1,
         selectedPic: MainSvgImageConstants.chauffeursSelectedIcon,
         unselectedPic: MainSvgImageConstants.chauffeursUnselectedIcon,
-        label: t.nav_bar_items.journey,
+        label: "Chauffeurs",
       ),
       MainTabItem(
         selected: currentIndex == 2,
         selectedPic: MainSvgImageConstants.trucksSelectedIcon,
         unselectedPic: MainSvgImageConstants.trucksUnselectedIcon,
-        label: t.nav_bar_items.sharing,
+        label: "Camions",
       ),
       MainTabItem(
         selected: currentIndex == 3,
         selectedPic: MainSvgImageConstants.vouchersSelectedIcon,
         unselectedPic: MainSvgImageConstants.vouchersUnselectedIcon,
-        label: t.nav_bar_items.track,
+        label: "Les Bons",
       ),
     ];
   }
@@ -100,6 +101,7 @@ class BottomNavLayoutContent extends StatelessWidget {
       pages: [
         (navKey) => const CommonWidgetsPage(),
         (navKey) => const SplashPage(),
+        //(navKey) => const DriverHomePage(),
 
         // (navKey) => const CommonWidgetsPage(),
       ],

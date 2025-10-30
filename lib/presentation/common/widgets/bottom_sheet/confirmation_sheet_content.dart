@@ -4,7 +4,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:sotulub_app/i18n/strings.g.dart';
 import 'package:sotulub_app/presentation/common/theme/app_buttons_theme.dart';
 import 'package:sotulub_app/presentation/common/theme/app_text_styles.dart';
-import 'package:sotulub_app/presentation/common/widgets/buttons/hia_text_button.dart';
+import 'package:sotulub_app/presentation/common/widgets/buttons/sb_text_button.dart';
 
 class ConfirmationSheetContent extends StatelessWidget {
   const ConfirmationSheetContent(
